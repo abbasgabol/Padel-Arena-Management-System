@@ -1,0 +1,13 @@
+.reportwork/
+Submission/
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.zip
+__pycache__/
+.report-packages/
+Project Report.docx
+Project Report.md
+Submission README.txt
