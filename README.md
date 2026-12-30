@@ -1,6 +1,25 @@
 # Padel and Sports Arena Management System
 
-**Court Manager** is a C# Windows Forms desktop application for managing sports courts, bookings, equipment rentals, payments, and operational reports. It connects to Microsoft SQL Server through ADO.NET.
+**Court Manager** is a database driven desktop application that brings court scheduling, customer management, equipment rentals, and payment tracking into one workspace. Built with **C# Windows Forms** and **Microsoft SQL Server**, the system demonstrates how a relational database can support everyday operations at a sports arena.
+
+The project combines a responsive desktop interface with a normalized relational schema, transactional booking logic, and SQL reporting. Staff can manage reservations and checkout while administrators maintain the arena’s records. ADO.NET connects the interface to SQL Server and passes data through parameterized queries and stored procedures.
+
+### Technology stack
+
+| Technology | Role in the project |
+| --- | --- |
+| C# and Windows Forms | Desktop interface, navigation, input validation, and workflows |
+| Microsoft SQL Server and T-SQL | Relational storage, constraints, views, stored procedures, triggers, and reports |
+| ADO.NET | Data access between the Windows Forms client and SQL Server |
+| SQL Server Management Studio | Database setup and SQL management |
+| .NET Framework 4.7.2 | Application runtime |
+
+### Engineering highlights
+
+- Designed a relational schema with primary and foreign keys to connect bookings, courts, customers, staff, rentals, and payments.
+- Implemented booking overlap checks and transactional saves to protect court availability.
+- Used SQL constraints and triggers to enforce data rules and maintain equipment stock.
+- Built role based navigation, editable records, and reports using joins, grouping, and aggregate functions.
 
 ![Court Manager dashboard preview](Interface%20Previews/02-dashboard.png)
 
