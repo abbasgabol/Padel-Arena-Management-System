@@ -1,6 +1,5 @@
 PADEL AND SPORTS ARENA MANAGEMENT SYSTEM
 Muhammad Abbas Gabol
-SP25 BSCS 0007
 
 SETUP
 1. Open SQL Server Management Studio and connect to your SQL Server instance.

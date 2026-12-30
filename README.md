@@ -109,5 +109,4 @@ The schema contains Staff, Sports, Courts, Customers, Bookings, Equipment, Renta
 ## Student
 
 **Muhammad Abbas Gabol**  
-**Roll number** — SP25 BSCS 0007  
 **Course** — Database Management Systems

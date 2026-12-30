@@ -37,14 +37,14 @@ doc=Document(); sec=doc.sections[0]; sec.left_margin=sec.right_margin=Inches(0.9
 normal=doc.styles['Normal']; normal.font.name='Segoe UI'; normal.font.size=Pt(11)
 doc.add_heading('Padel and Sports Arena Management System',0)
 doc.add_paragraph('DBMS Project Report')
-doc.add_paragraph('Muhammad Abbas Gabol\nSP25 BSCS 0007\nDatabase Management Systems')
+doc.add_paragraph('Muhammad Abbas Gabol\nDatabase Management Systems')
 pdf.setFillColor(HexColor(navy));pdf.rect(0,0,W,H,fill=1,stroke=0)
 pdf.setFillColor(HexColor('#60a5fa'));pdf.setFont('SegoeBold',11);pdf.drawString(margin,H-75,'DATABASE MANAGEMENT SYSTEMS')
 pdf.setFillColor(white);pdf.setFont('SegoeBold',32)
 for i,t in enumerate(['Padel and Sports Arena','Management System']): pdf.drawString(margin,H-160-i*43,t)
 pdf.setFont('Segoe',18);pdf.drawString(margin,H-260,'Project Report')
 pdf.setFont('Segoe',13)
-for i,t in enumerate(['Muhammad Abbas Gabol','SP25 BSCS 0007','C# Windows Forms and Microsoft SQL Server']):pdf.drawString(margin,H-325-i*25,t)
+for i,t in enumerate(['Muhammad Abbas Gabol','C# Windows Forms and Microsoft SQL Server']):pdf.drawString(margin,H-325-i*25,t)
 pdf.setStrokeColor(HexColor('#60a5fa'));pdf.setLineWidth(2);pdf.rect(margin,105,width,150);pdf.line(W/2,105,W/2,255);pdf.rect(margin+70,130,width-140,100)
 pdf.showPage()
 
@@ -55,7 +55,7 @@ def frame(title,n):
     pdf.setFillColor(HexColor(blue));pdf.setFont('SegoeBold',9);pdf.drawString(margin,H-35,'COURT MANAGER  /  DBMS PROJECT')
     pdf.setStrokeColor(HexColor(line));pdf.line(margin,H-45,W-margin,H-45)
     pdf.setFillColor(HexColor(navy));pdf.setFont('SegoeBold',23);pdf.drawString(margin,H-79,title)
-    pdf.line(margin,36,W-margin,36);pdf.setFont('Segoe',9);pdf.setFillColor(HexColor(muted));pdf.drawString(margin,22,'Muhammad Abbas Gabol  |  SP25 BSCS 0007');pdf.drawRightString(W-margin,22,str(n))
+    pdf.line(margin,36,W-margin,36);pdf.setFont('Segoe',9);pdf.setFillColor(HexColor(muted));pdf.drawString(margin,22,'Muhammad Abbas Gabol');pdf.drawRightString(W-margin,22,str(n))
 for n,(title,blocks) in enumerate(pages,2):
     frame(title,n); y=H-100
     doc.add_page_break();doc.add_heading(title,level=1)
